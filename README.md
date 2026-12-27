@@ -6,7 +6,7 @@ Offline native Android app built in Kotlin with Jetpack Compose.
 - **No internet permission • No ads • No login**
 
 ## Download APK
-Download **`Ishara-v1.0.apk`** directly from the [Releases](https://github.com/muavia69/Ishara/releases/latest) page.
+Download **`Ishara-v1.0.apk`** directly: [Download Ishara-v1.0.apk](https://github.com/muavia69/Ishara/raw/main/Ishara-v1.0.apk)
 
 ## Features
 1. **Back Tap** (`بیک ٹیپ`) — double & triple tap with Low/Medium/High sensitivity, Test Mode, pocket & flat-table ignore.
