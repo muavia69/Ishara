@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ishara</string>
+    <string name="app_name_urdu">اشارہ</string>
+    <string name="accessibility_service_label">Ishara / اشارہ</string>
+    <string name="accessibility_service_description">اشارہ اس سروس کو صرف اسکرین شاٹ لینے اور اسکرین لاک کرنے کے لیے استعمال کرتا ہے۔ کوئی ذاتی ڈیٹا نہیں پڑھا جاتا اور نہ ہی انٹرنیٹ استعمال ہوتا ہے۔\nIshara uses this service only to take screenshots and lock the screen. No screen content is read and no internet is used.</string>
+    <string name="notif_channel_service_name">Ishara Service / اشارہ سروس</string>
+    <string name="notif_channel_service_desc">Persistent notification while gestures are enabled</string>
+    <string name="notif_channel_charge_name">Full Charge Alert / فل چارج الرٹ</string>
+    <string name="notif_channel_charge_desc">Alerts when battery reaches your target level</string>
+</resources>

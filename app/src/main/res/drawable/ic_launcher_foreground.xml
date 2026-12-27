@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer ripple ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,28A26,26 0 1,1 53.99,28Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#802DD4BF" />
+    <!-- Glowing gesture spark -->
+    <path
+        android:fillColor="#FF2DD4BF"
+        android:pathData="M54,32L59.5,48.5L76,54L59.5,59.5L54,76L48.5,59.5L32,54L48.5,48.5Z" />
+    <path
+        android:fillColor="#FFE0FAF6"
+        android:pathData="M54,48A6,6 0 1,1 53.99,48Z" />
+</vector>
